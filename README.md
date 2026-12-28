@@ -43,7 +43,6 @@ Needs macOS 14 or later. Tested so far only on macOS 27.
 - **It reads the trackpad through a part of macOS that Apple doesn't document.** A new macOS can break that, until there is an
   update.
 - **If Slidelight quits or crashes,** the trackpad is as before.
-- **Before an exam with Safe Exam Browser, quit Slidelight.** If you forget, it does nothing while the exam runs.
 - **To remove it,** quit Slidelight and drag it to the Trash. You can take away the permission in System Settings → Privacy &
   Security.
 
