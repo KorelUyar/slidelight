@@ -1,0 +1,11 @@
+Slidelight
+© 2026 KorelUyar
+
+You may use Slidelight free of charge, privately and at work, on as many Macs as you like.
+You may pass on the unchanged download free of charge.
+
+You may not sell it, change it and pass it on, or offer it under another name.
+The source code isn't part of this repository.
+
+Slidelight comes as it is, without any warranty. As far as the law allows, its maker isn't liable for damage that comes
+from using it.
