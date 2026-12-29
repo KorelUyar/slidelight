@@ -14,8 +14,10 @@ This repository holds the downloads. The page with pictures: [slidelight.uyarid.
 - **Tap a corner twice:** play and pause, mute, microphone, screenshot, Mission Control, dark mode, lock. Or open an app, run a
   shortcut, press keys, insert a text.
 - **Any key,** also the ones macOS already uses, and several after each other.
-- **Something else in every app,** if you like, and on each trackpad.
+- **Something else in every app,** if you like: change one zone for an app, and the others stay as they are everywhere.
+- **Each trackpad its own,** if you use two.
 - **Every zone as large as you want it:** drag its border.
+- **Feel it:** the trackpad vibrates while you slide and clicks at a double tap. Off, light, medium or strong.
 
 ## Private
 
